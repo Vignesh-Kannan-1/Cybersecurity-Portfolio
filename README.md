@@ -86,8 +86,8 @@ PSG College of Arts & Science
 - Google Cybersecurity Professional Certificate
 - Splunk Search Expert Specialization
 - Zendesk Customer Service Professional Certificate
-- CompTIA A+ (In Progress)
-- CompTIA Security+ (In Progress)
+- CompTIA A+ 
+- CompTIA Security+ 
 
 ---
 
